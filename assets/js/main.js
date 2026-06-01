@@ -115,8 +115,23 @@ function setupMenu(){
 function setupNewsletter(){
   qsa('[data-newsletter]').forEach(form=>form.addEventListener('submit', e=>{e.preventDefault(); const msg=form.querySelector('[data-newsletter-msg]'); if(msg) msg.textContent='Formulario mock: conecta tu herramienta de email antes de publicar.';}));
 }
+function setupCookieBanner(){
+  const storageKey = 'superpelazo-cookie-choice';
+  if(localStorage.getItem(storageKey)) return;
+  const banner = document.createElement('section');
+  banner.className = 'cookie-banner';
+  banner.setAttribute('aria-label', 'Aviso de cookies');
+  banner.innerHTML = `<div class="cookie-banner__grid"><div><strong>Privacidad clara antes de publicar.</strong><p>Usamos solo almacenamiento técnico para recordar esta elección. Si activas analítica, publicidad o email marketing, añade proveedores reales y consentimiento granular en la <a href="cookies.html">política de cookies</a>.</p></div><div class="cookie-banner__actions"><button class="btn secondary small" type="button" data-cookie-reject>Rechazar no necesarias</button><button class="btn hot small" type="button" data-cookie-accept>Aceptar aviso</button></div></div>`;
+  document.body.appendChild(banner);
+  const saveChoice = choice => {
+    localStorage.setItem(storageKey, JSON.stringify({choice, date: new Date().toISOString()}));
+    banner.hidden = true;
+  };
+  banner.querySelector('[data-cookie-reject]').addEventListener('click', () => saveChoice('necessary'));
+  banner.querySelector('[data-cookie-accept]').addEventListener('click', () => saveChoice('accepted'));
+}
 async function init(){
-  setupMenu(); setupNewsletter();
+  setupMenu(); setupNewsletter(); setupCookieBanner();
   const products = await getProducts();
   renderProductGrid(products.slice(0, qs('body')?.dataset.page === 'home' ? 3 : products.length));
   renderComparison(products);
