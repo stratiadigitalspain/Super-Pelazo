@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://superpelazo.com/sitemap.xml

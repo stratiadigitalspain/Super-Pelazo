@@ -1,0 +1,366 @@
+[
+  {
+    "asin": "MOCK-SCALP-001",
+    "slug": "masajeador-silicona-ducha-suave",
+    "name": "Masajeador capilar de silicona para ducha",
+    "brand": "MockCare",
+    "category": "Masajeadores manuales",
+    "subcategory": "Silicona para ducha",
+    "price": "12,99 €",
+    "priceNote": "Dato simulado. Sustituir por API de Amazon.",
+    "rating": "4.6",
+    "reviews": "1.284",
+    "image": "assets/img/product-silicona.svg",
+    "gallery": [
+      "assets/img/product-silicona.svg",
+      "assets/img/product-silicona-2.svg"
+    ],
+    "badge": "Mejor para empezar",
+    "tagline": "El gesto sencillo para convertir el lavado en ritual.",
+    "features": [
+      "Púas suaves de silicona",
+      "Uso en seco o durante el lavado",
+      "Agarre cómodo",
+      "Fácil de limpiar"
+    ],
+    "benefits": [
+      "Ayuda a repartir el champú de forma más uniforme",
+      "Aporta sensación de limpieza profunda sin rascar",
+      "Favorece una rutina constante de masaje capilar"
+    ],
+    "problems": [
+      "Cuero cabelludo cargado",
+      "Rutina capilar poco constante",
+      "Sensación de poca limpieza en la raíz"
+    ],
+    "idealFor": [
+      "Principiantes",
+      "Cabello fino o cuero cabelludo sensible",
+      "Personas que quieren gastar poco"
+    ],
+    "notFor": [
+      "Quien busca un dispositivo electrónico",
+      "Personas con heridas, irritación intensa o dolor en el cuero cabelludo"
+    ],
+    "pros": [
+      "Precio bajo",
+      "Muy fácil de usar",
+      "No necesita carga"
+    ],
+    "cons": [
+      "No tiene funciones LED",
+      "Depende totalmente de la constancia"
+    ],
+    "specs": {
+      "Tipo": "Manual",
+      "Material": "Silicona suave",
+      "Uso": "Ducha/seco",
+      "Alimentación": "No aplica",
+      "Nivel": "Inicial"
+    },
+    "affiliateUrl": "https://www.amazon.es/dp/MOCK-SCALP-001?tag=TU-TAG-21"
+  },
+  {
+    "asin": "MOCK-LED-002",
+    "slug": "peine-led-rojo-vibracion-capilar",
+    "name": "Peine LED rojo con vibración capilar",
+    "brand": "RedRoot Mock",
+    "category": "Peines LED rojo",
+    "subcategory": "LED + vibración",
+    "price": "59,90 €",
+    "priceNote": "Dato simulado. Sustituir por API de Amazon.",
+    "rating": "4.3",
+    "reviews": "742",
+    "image": "assets/img/product-led.svg",
+    "gallery": [
+      "assets/img/product-led.svg",
+      "assets/img/product-led-2.svg"
+    ],
+    "badge": "Más buscado",
+    "tagline": "Para quien quiere una rutina capilar más tecnológica.",
+    "features": [
+      "Luz roja LED",
+      "Vibración suave",
+      "Formato peine",
+      "Carga USB"
+    ],
+    "benefits": [
+      "Hace que la rutina sea más guiada y fácil de repetir",
+      "Combina masaje y luz roja en un mismo gesto",
+      "Aporta sensación de tratamiento premium en casa"
+    ],
+    "problems": [
+      "Falta de constancia",
+      "Interés por rutinas más completas",
+      "Búsqueda de herramientas capilares avanzadas"
+    ],
+    "idealFor": [
+      "Usuarios constantes",
+      "Personas que comparan antes de comprar",
+      "Quien busca un producto de ticket medio"
+    ],
+    "notFor": [
+      "Quien busca resultados inmediatos",
+      "Personas con patologías capilares no diagnosticadas",
+      "Uso sin leer instrucciones"
+    ],
+    "pros": [
+      "Producto diferencial",
+      "Buen argumento de comparativa",
+      "Mayor valor percibido"
+    ],
+    "cons": [
+      "Precio superior",
+      "Requiere carga",
+      "Hay que revisar certificaciones y fabricante"
+    ],
+    "specs": {
+      "Tipo": "Electrónico",
+      "Funciones": "LED rojo + vibración",
+      "Uso": "Seco",
+      "Alimentación": "USB",
+      "Nivel": "Intermedio"
+    },
+    "affiliateUrl": "https://www.amazon.es/dp/MOCK-LED-002?tag=TU-TAG-21"
+  },
+  {
+    "asin": "MOCK-WOOD-003",
+    "slug": "cepillo-bambu-puas-redondeadas",
+    "name": "Cepillo de bambú con púas redondeadas",
+    "brand": "Bamboo Mock",
+    "category": "Cepillos suaves",
+    "subcategory": "Bambú y madera",
+    "price": "18,50 €",
+    "priceNote": "Dato simulado. Sustituir por API de Amazon.",
+    "rating": "4.5",
+    "reviews": "2.031",
+    "image": "assets/img/product-bambu.svg",
+    "gallery": [
+      "assets/img/product-bambu.svg"
+    ],
+    "badge": "Uso diario",
+    "tagline": "Desenreda con suavidad y masajea la raíz sin complicarte.",
+    "features": [
+      "Púas redondeadas",
+      "Mango de bambú",
+      "Cojín flexible",
+      "Uso diario"
+    ],
+    "benefits": [
+      "Mejora la experiencia de cepillado",
+      "Evita tirones innecesarios",
+      "Acompaña una rutina de cuidado suave"
+    ],
+    "problems": [
+      "Tirones al cepillar",
+      "Cabello fino",
+      "Necesidad de una herramienta diaria"
+    ],
+    "idealFor": [
+      "Cabello largo",
+      "Rutina diaria",
+      "Regalo práctico"
+    ],
+    "notFor": [
+      "Masaje intenso",
+      "Quien busca LED o vibración"
+    ],
+    "pros": [
+      "Bonito y natural",
+      "Apto para uso frecuente",
+      "Buen precio"
+    ],
+    "cons": [
+      "No sustituye un masajeador específico",
+      "No es impermeable como silicona"
+    ],
+    "specs": {
+      "Tipo": "Manual",
+      "Material": "Bambú/madera",
+      "Uso": "Seco",
+      "Alimentación": "No aplica",
+      "Nivel": "Inicial"
+    },
+    "affiliateUrl": "https://www.amazon.es/dp/MOCK-WOOD-003?tag=TU-TAG-21"
+  },
+  {
+    "asin": "MOCK-PACK-004",
+    "slug": "pack-rutina-raiz-masajeador-peine",
+    "name": "Pack rutina raíz: masajeador + peine suave",
+    "brand": "SuperPelazo Selection",
+    "category": "Packs de rutina",
+    "subcategory": "Pack iniciación",
+    "price": "24,90 €",
+    "priceNote": "Dato simulado. Sustituir por API de Amazon.",
+    "rating": "4.7",
+    "reviews": "396",
+    "image": "assets/img/product-pack.svg",
+    "gallery": [
+      "assets/img/product-pack.svg"
+    ],
+    "badge": "Mejor calidad-precio",
+    "tagline": "Todo lo básico para empezar sin perder horas comparando.",
+    "features": [
+      "Masajeador manual",
+      "Peine suave",
+      "Rutina de 5 minutos",
+      "Uso en casa"
+    ],
+    "benefits": [
+      "Facilita empezar con una rutina completa",
+      "Evita comprar productos sueltos sin criterio",
+      "Ideal para regalo o primera compra"
+    ],
+    "problems": [
+      "No saber qué comprar",
+      "Demasiadas opciones en Amazon",
+      "Falta de rutina"
+    ],
+    "idealFor": [
+      "Principiantes",
+      "Compradores prácticos",
+      "Regalos de autocuidado"
+    ],
+    "notFor": [
+      "Usuarios que quieren LED",
+      "Quien ya tiene varias herramientas"
+    ],
+    "pros": [
+      "Compra simple",
+      "Buen ticket",
+      "Muy fácil de explicar"
+    ],
+    "cons": [
+      "No incluye dispositivo electrónico",
+      "Debe revisarse disponibilidad real"
+    ],
+    "specs": {
+      "Tipo": "Pack manual",
+      "Material": "Silicona + peine",
+      "Uso": "Ducha/seco",
+      "Alimentación": "No aplica",
+      "Nivel": "Inicial"
+    },
+    "affiliateUrl": "https://www.amazon.es/dp/MOCK-PACK-004?tag=TU-TAG-21"
+  },
+  {
+    "asin": "MOCK-PRO-005",
+    "slug": "masajeador-capilar-electrico-cabezal-multiple",
+    "name": "Masajeador capilar eléctrico con cabezales suaves",
+    "brand": "ScalpPro Mock",
+    "category": "Masajeadores eléctricos",
+    "subcategory": "Eléctrico recargable",
+    "price": "39,99 €",
+    "priceNote": "Dato simulado. Sustituir por API de Amazon.",
+    "rating": "4.4",
+    "reviews": "921",
+    "image": "assets/img/product-electrico.svg",
+    "gallery": [
+      "assets/img/product-electrico.svg"
+    ],
+    "badge": "Más cómodo",
+    "tagline": "Masaje automático para quien quiere relajarse sin hacerlo manualmente.",
+    "features": [
+      "Cabezales suaves",
+      "Movimiento automático",
+      "Batería recargable",
+      "Uso seco"
+    ],
+    "benefits": [
+      "Reduce el esfuerzo manual",
+      "Aporta experiencia spa en casa",
+      "Bueno para rituales de noche"
+    ],
+    "problems": [
+      "Tensión acumulada",
+      "Pereza para masajear manualmente",
+      "Búsqueda de comodidad"
+    ],
+    "idealFor": [
+      "Personas que valoran comodidad",
+      "Uso relajante",
+      "Rutina nocturna"
+    ],
+    "notFor": [
+      "Quien quiere usarlo dentro de la ducha",
+      "Cuero cabelludo muy sensible"
+    ],
+    "pros": [
+      "Experiencia más premium",
+      "Masaje uniforme",
+      "Buen producto de comparativa"
+    ],
+    "cons": [
+      "Más voluminoso",
+      "Requiere mantenimiento y carga"
+    ],
+    "specs": {
+      "Tipo": "Electrónico",
+      "Funciones": "Masaje automático",
+      "Uso": "Seco",
+      "Alimentación": "Recargable",
+      "Nivel": "Intermedio"
+    },
+    "affiliateUrl": "https://www.amazon.es/dp/MOCK-PRO-005?tag=TU-TAG-21"
+  },
+  {
+    "asin": "MOCK-DERMA-006",
+    "slug": "dermaroller-cuero-cabelludo-uso-cosmetico",
+    "name": "Rodillo cosmético para cuero cabelludo",
+    "brand": "DermaMock",
+    "category": "Herramientas avanzadas",
+    "subcategory": "Rodillos cosméticos",
+    "price": "14,95 €",
+    "priceNote": "Dato simulado. Sustituir por API de Amazon.",
+    "rating": "4.1",
+    "reviews": "518",
+    "image": "assets/img/product-derma.svg",
+    "gallery": [
+      "assets/img/product-derma.svg"
+    ],
+    "badge": "Avanzado",
+    "tagline": "Herramienta que exige más información, higiene y criterio.",
+    "features": [
+      "Formato rodillo",
+      "Uso cosmético",
+      "Requiere higiene estricta",
+      "No apto para cualquier usuario"
+    ],
+    "benefits": [
+      "Permite crear contenidos de guía y advertencias",
+      "Atrae búsquedas de intención alta",
+      "Funciona bien en comparativas avanzadas"
+    ],
+    "problems": [
+      "Compras impulsivas sin entender riesgos",
+      "Necesidad de guía clara",
+      "Dudas sobre uso correcto"
+    ],
+    "idealFor": [
+      "Usuarios informados",
+      "Rutinas cosméticas avanzadas",
+      "Comparativas educativas"
+    ],
+    "notFor": [
+      "Principiantes sin guía",
+      "Personas con irritación, heridas o problemas dermatológicos"
+    ],
+    "pros": [
+      "Búsqueda específica",
+      "Buen contenido educativo",
+      "Precio accesible"
+    ],
+    "cons": [
+      "Más delicado de recomendar",
+      "Requiere advertencias claras"
+    ],
+    "specs": {
+      "Tipo": "Manual avanzado",
+      "Material": "Metal/plástico",
+      "Uso": "Cosmético",
+      "Alimentación": "No aplica",
+      "Nivel": "Avanzado"
+    },
+    "affiliateUrl": "https://www.amazon.es/dp/MOCK-DERMA-006?tag=TU-TAG-21"
+  }
+]
